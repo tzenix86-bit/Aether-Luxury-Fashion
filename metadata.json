@@ -1,0 +1,6 @@
+{
+  "name": "Aether Studio - Luxury Fashion",
+  "description": "An ultra-premium, cinematic luxury fashion digital atelier, featuring interactive bespoke customization, responsive sound design, immersive lookbook story, glassmorphic UI elements, and a smooth fluid checkout system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
